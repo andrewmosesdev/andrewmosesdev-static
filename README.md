@@ -1,1 +1,0 @@
-# andrewmosesdev-static
